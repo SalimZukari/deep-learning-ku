@@ -1,0 +1,11 @@
+.ipynb_checkpoints/
+__pycache__/
+data/
+MNIST/
+wandb/
+models/
+*.pth
+*.pt
+.DS_Store
+images/
+*.npz
